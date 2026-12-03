@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 84" width="100%" role="img" aria-label="ESPECIALIDAD: APIs REST · SQL · IA">
+  
+  <defs>
+    <linearGradient id="bg-stat-focus" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#121926" />
+    </linearGradient>
+    <linearGradient id="accent-stat-focus" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <linearGradient id="glow-stat-focus" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-stat-focus">
+      <rect x="0.5" y="0.5" width="299" height="83" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-stat-focus)">
+    <rect x="0" y="0" width="300" height="84" fill="url(#bg-stat-focus)" />
+    <rect x="0" y="42" width="300" height="36" fill="url(#glow-stat-focus)" />
+    <rect x="0" y="78" width="300" height="6" fill="url(#accent-stat-focus)" />
+    <line x1="16" y1="1.5" x2="284" y2="1.5" stroke="rgba(255,255,255,0.07)" stroke-width="1" />
+    <g><circle cx="274" cy="10" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="280" cy="10" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="286" cy="10" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="274" cy="16" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="280" cy="16" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="286" cy="16" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="274" cy="22" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="280" cy="22" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="286" cy="22" r="1.3" fill="#06B6D4" fill-opacity="0.18" /></g>
+  </g>
+  <rect x="0.5" y="0.5" width="299" height="83" rx="14" fill="none" stroke="#2B3440" stroke-width="1" />
+
+  <text x="18" y="23" fill="#38BDF8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">ESPECIALIDAD</text>
+  <text x="18" y="45" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700">APIs REST · SQL · IA</text>
+  <text x="18" y="64" fill="#7D8590" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5">Node.js, Express y Datos</text>
+</svg>

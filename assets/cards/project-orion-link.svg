@@ -10,7 +10,7 @@
       <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
     <linearGradient id="glow-project-orion-link" x1="0%" y1="100%" x2="0%" y2="0%">
-      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.12" />
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.18" />
       <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
     </linearGradient>
     <clipPath id="clip-project-orion-link">
@@ -20,14 +20,15 @@
 
   <g clip-path="url(#clip-project-orion-link)">
     <rect x="0" y="0" width="460" height="264" fill="url(#bg-project-orion-link)" />
-    <rect x="0" y="226.5" width="460" height="32" fill="url(#glow-project-orion-link)" />
-    <rect x="0" y="258.5" width="460" height="5.5" fill="url(#accent-project-orion-link)" />
-    <line x1="16" y1="1.5" x2="444" y2="1.5" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+    <rect x="0" y="222" width="460" height="36" fill="url(#glow-project-orion-link)" />
+    <rect x="0" y="258" width="460" height="6" fill="url(#accent-project-orion-link)" />
+    <line x1="16" y1="1.5" x2="444" y2="1.5" stroke="rgba(255,255,255,0.07)" stroke-width="1" />
+    <g><circle cx="434" cy="10" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="440" cy="10" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="446" cy="10" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="434" cy="16" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="440" cy="16" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="446" cy="16" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="434" cy="22" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="440" cy="22" r="1.3" fill="#06B6D4" fill-opacity="0.18" /><circle cx="446" cy="22" r="1.3" fill="#06B6D4" fill-opacity="0.18" /></g>
   </g>
   <rect x="0.5" y="0.5" width="459" height="263" rx="14" fill="none" stroke="#2B3440" stroke-width="1" />
 
   <!-- Header: Icon, Title, Subtitle & Badge -->
-  <rect x="24" y="22" width="38" height="38" rx="10" fill="rgba(6, 182, 212, 0.12)" stroke="rgba(6, 182, 212, 0.35)" stroke-width="1" />
+  <rect x="24" y="22" width="38" height="38" rx="10" fill="rgba(6, 182, 212, 0.13)" stroke="rgba(6, 182, 212, 0.38)" stroke-width="1" />
   
         <g transform="translate(33, 31)">
           <circle cx="10" cy="10" r="2.2" fill="#06B6D4" />
@@ -39,7 +40,7 @@
   <text x="74" y="38" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Orion Link</text>
   <text x="74" y="56" fill="#7D8590" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">CRM Soporte Técnico &amp; Operaciones ISP (FTTH)</text>
   
-      <rect x="344" y="23" width="92" height="22" rx="11" fill="#161B22" stroke="rgba(34, 197, 94, 0.35)" stroke-width="1" />
+      <rect x="344" y="23" width="92" height="22" rx="11" fill="#161B22" stroke="rgba(34, 197, 94, 0.38)" stroke-width="1" />
       <circle cx="355" cy="34" r="3" fill="#22C55E" />
       <text x="363" y="37.5" fill="#56D364" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700">PRODUCCIÓN</text>
 
@@ -55,20 +56,20 @@
   <g>
     
     <g>
-      <rect x="24" y="168" width="96" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
-      <text x="72" y="183.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">Node.js OOP</text>
+      <rect x="24" y="168" width="96" height="24" rx="6" fill="#161B22" stroke="rgba(6, 182, 212, 0.28)" stroke-width="1" />
+      <text x="72" y="183.5" text-anchor="middle" fill="#D2D9E0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">Node.js OOP</text>
     </g>
     <g>
-      <rect x="128" y="168" width="83" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
-      <text x="169.5" y="183.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">Express 5</text>
+      <rect x="128" y="168" width="83" height="24" rx="6" fill="#161B22" stroke="rgba(6, 182, 212, 0.28)" stroke-width="1" />
+      <text x="169.5" y="183.5" text-anchor="middle" fill="#D2D9E0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">Express 5</text>
     </g>
     <g>
-      <rect x="219" y="168" width="69" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
-      <text x="253.5" y="183.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">MySQL 8</text>
+      <rect x="219" y="168" width="69" height="24" rx="6" fill="#161B22" stroke="rgba(6, 182, 212, 0.28)" stroke-width="1" />
+      <text x="253.5" y="183.5" text-anchor="middle" fill="#D2D9E0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">MySQL 8</text>
     </g>
     <g>
-      <rect x="296" y="168" width="62" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
-      <text x="327" y="183.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">Docker</text>
+      <rect x="296" y="168" width="62" height="24" rx="6" fill="#161B22" stroke="rgba(6, 182, 212, 0.28)" stroke-width="1" />
+      <text x="327" y="183.5" text-anchor="middle" fill="#D2D9E0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">Docker</text>
     </g>
   </g>
 
