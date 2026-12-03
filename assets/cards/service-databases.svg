@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="100%" role="img" aria-label="Ingeniería de Datos &amp; SQL-First">
+  <defs>
+    <linearGradient id="bg-service-databases" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#121926" />
+    </linearGradient>
+    <linearGradient id="accent-service-databases" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#0891B2" />
+    </linearGradient>
+    <linearGradient id="glow-service-databases" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-service-databases">
+      <rect x="0.5" y="0.5" width="459" height="219" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-service-databases)">
+    <rect x="0" y="0" width="460" height="220" fill="url(#bg-service-databases)" />
+    <rect x="0" y="182.5" width="460" height="32" fill="url(#glow-service-databases)" />
+    <rect x="0" y="214.5" width="460" height="5.5" fill="url(#accent-service-databases)" />
+    <line x1="16" y1="1.5" x2="444" y2="1.5" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+  </g>
+  <rect x="0.5" y="0.5" width="459" height="219" rx="14" fill="none" stroke="#2B3440" stroke-width="1" />
+
+  <!-- Icon Badge & Title -->
+  <rect x="24" y="22" width="38" height="38" rx="10" fill="rgba(6, 182, 212, 0.12)" stroke="rgba(6, 182, 212, 0.35)" stroke-width="1" />
+  
+        <g transform="translate(33, 31)">
+          <ellipse cx="10" cy="4.5" rx="7" ry="2.5" fill="none" stroke="#06B6D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3 4.5 V10 C3 11.4 6.1 12.5 10 12.5 C13.9 12.5 17 11.4 17 10 V4.5" fill="none" stroke="#06B6D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M3 10 V15.5 C3 16.9 6.1 18 10 18 C13.9 18 17 16.9 17 15.5 V10" fill="none" stroke="#06B6D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+  <text x="74" y="46" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Ingeniería de Datos &amp; SQL-First</text>
+
+  <!-- Description -->
+  <g>
+    <text x="24" y="88" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13">Modelado relacional desde requisitos de negocio,</text>
+    <text x="24" y="107" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13">normalización, seguridad Row-Level Security (RLS),</text>
+    <text x="24" y="126" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13">procedimientos PL/pgSQL y triggers en PostgreSQL y</text>
+    <text x="24" y="145" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13">MySQL.</text>
+  </g>
+
+  <!-- Tech Pills -->
+  <g>
+    
+    <g>
+      <rect x="24" y="166" width="89" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
+      <text x="68.5" y="181.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">PostgreSQL</text>
+    </g>
+    <g>
+      <rect x="121" y="166" width="76" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
+      <text x="159" y="181.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">PL/pgSQL</text>
+    </g>
+    <g>
+      <rect x="205" y="166" width="69" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
+      <text x="239.5" y="181.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">MySQL 8</text>
+    </g>
+    <g>
+      <rect x="282" y="166" width="62" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
+      <text x="313" y="181.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">Prisma</text>
+    </g>
+  </g>
+</svg>

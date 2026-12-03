@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 220" width="100%" role="img" aria-label="APIs REST &amp; Arquitectura Backend">
+  <defs>
+    <linearGradient id="bg-service-backend" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#121926" />
+    </linearGradient>
+    <linearGradient id="accent-service-backend" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22C55E" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="glow-service-backend" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#22C55E" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-service-backend">
+      <rect x="0.5" y="0.5" width="459" height="219" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-service-backend)">
+    <rect x="0" y="0" width="460" height="220" fill="url(#bg-service-backend)" />
+    <rect x="0" y="182.5" width="460" height="32" fill="url(#glow-service-backend)" />
+    <rect x="0" y="214.5" width="460" height="5.5" fill="url(#accent-service-backend)" />
+    <line x1="16" y1="1.5" x2="444" y2="1.5" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+  </g>
+  <rect x="0.5" y="0.5" width="459" height="219" rx="14" fill="none" stroke="#2B3440" stroke-width="1" />
+
+  <!-- Icon Badge & Title -->
+  <rect x="24" y="22" width="38" height="38" rx="10" fill="rgba(34, 197, 94, 0.12)" stroke="rgba(34, 197, 94, 0.35)" stroke-width="1" />
+  
+        <g transform="translate(33, 31)">
+          <polygon points="10,2 18,6 10,10 2,6" fill="none" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline points="2,10 10,14 18,10" fill="none" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline points="2,14 10,18 18,14" fill="none" stroke="#22C55E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+  <text x="74" y="46" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">APIs REST &amp; Arquitectura Backend</text>
+
+  <!-- Description -->
+  <g>
+    <text x="24" y="88" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13">Diseño de APIs REST modulares con Node.js, Express y</text>
+    <text x="24" y="107" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13">TypeScript en arquitectura por capas, autenticación</text>
+    <text x="24" y="126" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13">JWT, RBAC, validación estricta y manejo centralizado</text>
+    <text x="24" y="145" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13">de errores.</text>
+  </g>
+
+  <!-- Tech Pills -->
+  <g>
+    
+    <g>
+      <rect x="24" y="166" width="69" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
+      <text x="58.5" y="181.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">Node.js</text>
+    </g>
+    <g>
+      <rect x="101" y="166" width="83" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
+      <text x="142.5" y="181.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">Express 5</text>
+    </g>
+    <g>
+      <rect x="192" y="166" width="89" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
+      <text x="236.5" y="181.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">TypeScript</text>
+    </g>
+    <g>
+      <rect x="289" y="166" width="89" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
+      <text x="333.5" y="181.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">JWT / RBAC</text>
+    </g>
+  </g>
+</svg>
