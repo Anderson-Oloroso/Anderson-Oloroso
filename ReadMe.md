@@ -26,15 +26,15 @@
   <img src="https://komarev.com/ghpvc/?username=Anderson-Oloroso&style=for-the-badge&color=0891b2&label=VISITAS" alt="Profile views" />
 </div>
 
+<br />
+
 <p align="center">
-  <strong>Técnico en Desarrollo de Software · Ciudad de Guatemala, Guatemala</strong>
-  <br /><br />
-  <em>Hola, soy Henrik Anderson Oloroso García. Construyo APIs REST modulares en Node.js y TypeScript, bases de datos relacionales bien modeladas en PostgreSQL y MySQL, entornos reproducibles con Docker y sistemas de IA aplicada con búsqueda semántica (Qdrant + Google Gemini) y automatización en n8n. Enfocado en orden técnico, seguridad en la frontera y arquitecturas Zero-Knowledge.</em>
+  <img src="./assets/cards/section-intro.svg" alt="Henrik Anderson Oloroso García — Técnico en Desarrollo de Software · Lotus Neo" width="98%" />
 </p>
 
 <div align="center">
   <a href="https://github.com/Anderson-Oloroso">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=800&color=22C55E&center=true&vCenter=true&width=980&lines=APIs+REST+modulares+con+Node.js%2C+Express+y+TypeScript...;Ingenier%C3%ADa+de+Datos+SQL-First+(PostgreSQL+%26+MySQL)...;IA+Aplicada+y+RAG+con+Qdrant%2C+Google+Gemini+y+n8n...;Entornos+reproducibles+con+Docker+Compose+y+Cloud...;Arquitecturas+Zero-Knowledge%2C+RBAC+y+Ciberseguridad..." alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=800&color=22C55E&center=true&vCenter=true&width=980&lines=APIs+REST+modulares+con+Node.js%2C+Express+y+JavaScript...;Ingenier%C3%ADa+de+Datos+SQL-First+(PostgreSQL+%26+MySQL)...;IA+Aplicada+y+RAG+con+Qdrant%2C+Google+Gemini+y+n8n...;Entornos+reproducibles+con+Docker+Compose+y+Cloud...;Arquitecturas+limpias%2C+RBAC+y+seguridad+en+frontera..." alt="Typing SVG" />
   </a>
 </div>
 
@@ -44,13 +44,9 @@
 
 ## 🎯 Sobre Mí
 
-- **Arquitectura Backend:** Desarrollo de APIs REST por capas (`routes → controllers → services → repositories`) con Node.js, Express 5 y TypeScript, aplicando JWT, RBAC, validación estricta y manejo centralizado de errores.
-- **Ingeniería de Datos SQL-First:** Modelado relacional desde requisitos de negocio, normalización, Row-Level Security (RLS), procedimientos almacenados (`PL/pgSQL`) y triggers en PostgreSQL y MySQL.
-- **IA Aplicada & Automatización:** Búsqueda semántica híbrida con embeddings de Google Gemini y Qdrant, asistentes RAG con rol inalterable y orquestación de workflows en n8n.
-- **Contenedores & Cloud:** Entornos reproducibles con Docker Compose y despliegues desacoplados en Netlify, Railway y Render.
-- **Experiencia Operativa:** Soporte técnico, diagnóstico de equipos e inventarios y registros digitales en el Ministerio de la Defensa Nacional.
-- **Idiomas:** Español (Nativo) | Inglés C1 (Capacidad técnica y fluidez profesional).
-- **Enfoque:** Software limpio, reproducible y verificable, con proyección directa hacia ciberseguridad y criptografía aplicada.
+<p align="center">
+  <img src="./assets/cards/about-engineering.svg" alt="Enfoque Técnico" width="48%" />&nbsp;&nbsp;<img src="./assets/cards/about-profile.svg" alt="Trayectoria y Perfil" width="48%" />
+</p>
 
 ---
 
@@ -66,70 +62,30 @@
 
 ## 🛠️ Stack Tecnológico
 
-<div align="center">
-
-### **Backend & Lenguajes**
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-
-### **Bases de Datos & Vectorial**
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-<img src="https://img.shields.io/badge/PL/pgSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="PL/pgSQL" />
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logo=qdrant&logoColor=white" alt="Qdrant" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
-
-### **DevOps, Testing & Herramientas**
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-<img src="https://img.shields.io/badge/Bruno-F4AA41?style=for-the-badge&logo=bruno&logoColor=black" alt="Bruno" />
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-<img src="https://img.shields.io/badge/Insomnia-4000BF?style=for-the-badge&logo=insomnia&logoColor=white" alt="Insomnia" />
-
-### **Frontend & Maquetación**
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
-
-### **Automatización & IA**
-<img src="https://img.shields.io/badge/n8n-FF6D5A?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
-<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" alt="Google Gemini" />
-<img src="https://img.shields.io/badge/Telegram_Bot_API-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram API" />
-<img src="https://img.shields.io/badge/Google_Sheets_API-34A853?style=for-the-badge&logo=googlesheets&logoColor=white" alt="Google Sheets" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-8E44AD?style=for-the-badge&logo=openai&logoColor=white" alt="Prompt Engineering" />
-
-### **En Exploración & Práctica Continua**
-<sub><em>Lenguaje de sistemas con el que he trabajado en prácticas de lógica y algoritmos:</em></sub><br /><br />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-
-</div>
+<p align="center">
+  <img src="./assets/cards/stack-backend.svg" alt="Backend & Lenguajes" width="48%" />&nbsp;&nbsp;<img src="./assets/cards/stack-databases.svg" alt="Bases de Datos & Vectorial" width="48%" />
+  <br />
+  <img src="./assets/cards/stack-devops.svg" alt="DevOps, Testing & Control" width="48%" />&nbsp;&nbsp;<img src="./assets/cards/stack-frontend.svg" alt="Frontend & Maquetación" width="48%" />
+  <br />
+  <img src="./assets/cards/stack-ai.svg" alt="Automatización & IA" width="48%" />&nbsp;&nbsp;<img src="./assets/cards/stack-exploring.svg" alt="En Descubrimiento & Práctica" width="48%" />
+</p>
 
 ---
 
 ## 🚀 Proyectos Destacados
 
 <p align="center">
-  <a href="https://github.com/Anderson-Oloroso/prisma-vault"><img src="./assets/cards/project-prisma-vault.svg" alt="Prisma Vault — Bóveda Personal Zero-Knowledge" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/Anderson-Oloroso/orion-link-backend"><img src="./assets/cards/project-orion-link.svg" alt="Orion Link — CRM Soporte Técnico & Operaciones ISP (FTTH)" width="48%" /></a>
+  <a href="https://github.com/Anderson-Oloroso/orion-link-backend"><img src="./assets/cards/project-orion-link.svg" alt="Orion Link — CRM Soporte Técnico & Operaciones ISP (FTTH)" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/Anderson-Oloroso/qtrail"><img src="./assets/cards/project-qtrail.svg" alt="QTrail — Notas con Búsqueda Semántica Híbrida" width="48%" /></a>
   <br />
-  <a href="https://github.com/Anderson-Oloroso/qtrail"><img src="./assets/cards/project-qtrail.svg" alt="QTrail — Notas con Búsqueda Semántica Híbrida" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/Anderson-Oloroso/tessa"><img src="./assets/cards/project-tessa.svg" alt="Tessa — Asistente RAG Empresarial con Memoria" width="48%" /></a>
+  <a href="https://github.com/Anderson-Oloroso/minerva-lib"><img src="./assets/cards/project-minerva-lib.svg" alt="Minerva Lib — Gestión Bibliotecaria & Catálogo Fullstack" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/Anderson-Oloroso/tessa"><img src="./assets/cards/project-tessa.svg" alt="Tessa — Asistente RAG Empresarial con Memoria" width="48%" /></a>
   <br />
-  <a href="https://github.com/Anderson-Oloroso/minerva-lib"><img src="./assets/cards/project-minerva-lib.svg" alt="Minerva Lib — Gestión Bibliotecaria & Catálogo Fullstack" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/Anderson-Oloroso/tech-zone"><img src="./assets/cards/project-tech-zone.svg" alt="TechZone — Ingeniería de Datos Relacional SQL-First" width="48%" /></a>
+  <a href="https://github.com/Anderson-Oloroso/tech-zone"><img src="./assets/cards/project-tech-zone.svg" alt="TechZone — Ingeniería de Datos Relacional SQL-First" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/Anderson-Oloroso/portfolio"><img src="./assets/cards/project-portfolio.svg" alt="Portafolio Multi-Fase — Web Estática, Hub 3D & Aventura Cyberpunk" width="48%" /></a>
 </p>
 
 <div align="center">
   <sub><strong>Demos en Producción:</strong></sub><br /><br />
   <a href="https://lotusneo.dev">
     <img src="https://img.shields.io/badge/Lotus_Neo-lotusneo.dev-0891b2?style=flat-square&logo=vercel&logoColor=white" alt="Lotus Neo Demo" />
-  </a>
-  <a href="https://prisma-vault.lotusneo.dev">
-    <img src="https://img.shields.io/badge/Prisma_Vault-Zero--Knowledge-E11D48?style=flat-square&logo=letsencrypt&logoColor=white" alt="Prisma Vault Demo" />
   </a>
   <a href="https://orion-link.netlify.app">
     <img src="https://img.shields.io/badge/Orion_Link-CRM_FTTH-06B6D4?style=flat-square&logo=netlify&logoColor=white" alt="Orion Link Demo" />
@@ -140,6 +96,8 @@
   <a href="https://anderson-oloroso.github.io/portfolio/">
     <img src="https://img.shields.io/badge/Portafolio-Multi--Fase_3D-22C55E?style=flat-square&logo=githubpages&logoColor=white" alt="Portafolio Demo" />
   </a>
+  <br /><br />
+  <sub>Otros experimentos en laboratorio: <a href="https://github.com/Anderson-Oloroso/prisma-vault">Prisma Vault</a></sub>
 </div>
 
 ---
@@ -169,17 +127,8 @@
 
 ## 📫 Conecta Conmigo
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/anderson-oloroso-b45519327" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:o.and871@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-o.and871%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://lotusneo.dev">
-    <img src="https://img.shields.io/badge/Lotus_Neo-lotusneo.dev-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Lotus Neo" />
-  </a>
-  <a href="https://anderson-oloroso.github.io/portfolio/">
-    <img src="https://img.shields.io/badge/Portafolio_Web-Anderson--Oloroso-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Portafolio Anderson-Oloroso" />
-  </a>
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/Anderson-oloroso"><img src="./assets/cards/contact-linkedin.svg" alt="LinkedIn — Anderson-oloroso" width="48%" /></a>&nbsp;&nbsp;<a href="mailto:o.and871@gmail.com"><img src="./assets/cards/contact-gmail.svg" alt="Correo Electrónico — o.and871@gmail.com" width="48%" /></a>
+  <br />
+  <a href="https://lotusneo.dev"><img src="./assets/cards/contact-lotusneo.svg" alt="Lotus Neo — lotusneo.dev" width="48%" /></a>&nbsp;&nbsp;<a href="https://anderson-oloroso.github.io/portfolio/"><img src="./assets/cards/contact-portfolio.svg" alt="Portafolio Web — Anderson-Oloroso" width="48%" /></a>
+</p>

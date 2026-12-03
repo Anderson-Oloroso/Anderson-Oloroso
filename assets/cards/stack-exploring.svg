@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 152" width="100%" role="img" aria-label="En Descubrimiento &amp; Práctica">
+  
+  <defs>
+    <linearGradient id="bg-stack-exploring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#121926" />
+    </linearGradient>
+    <linearGradient id="accent-stack-exploring" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748B" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="glow-stack-exploring" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#64748B" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#64748B" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-stack-exploring">
+      <rect x="0.5" y="0.5" width="459" height="151" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-stack-exploring)">
+    <rect x="0" y="0" width="460" height="152" fill="url(#bg-stack-exploring)" />
+    <rect x="0" y="114.5" width="460" height="32" fill="url(#glow-stack-exploring)" />
+    <rect x="0" y="146.5" width="460" height="5.5" fill="url(#accent-stack-exploring)" />
+    <line x1="16" y1="1.5" x2="444" y2="1.5" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+  </g>
+  <rect x="0.5" y="0.5" width="459" height="151" rx="14" fill="none" stroke="#2B3440" stroke-width="1" />
+
+  <!-- Icon & Title -->
+  <rect x="24" y="18" width="32" height="32" rx="9" fill="rgba(100, 116, 139, 0.14)" stroke="rgba(100, 116, 139, 0.38)" stroke-width="1" />
+  
+        <g transform="translate(32, 26) scale(0.8)">
+          <circle cx="10" cy="10" r="7.5" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <polygon points="12.8,7.2 11.2,11.2 7.2,12.8 8.8,8.8" fill="none" stroke="#64748B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+  <text x="66" y="31" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700">En Descubrimiento &amp; Práctica</text>
+  <text x="66" y="48" fill="#7D8590" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500">Tecnologías en exploración y práctica continua</text>
+
+  <!-- Stack Pills -->
+  <g>
+    
+    <g>
+      <rect x="24" y="70" width="89" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
+      <text x="68.5" y="85.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">TypeScript</text>
+    </g>
+    <g>
+      <rect x="121" y="70" width="41" height="24" rx="6" fill="#161B22" stroke="#2B3440" stroke-width="1" />
+      <text x="141.5" y="85.5" text-anchor="middle" fill="#C9D1D9" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="10.5" font-weight="500">C++</text>
+    </g>
+  </g>
+</svg>

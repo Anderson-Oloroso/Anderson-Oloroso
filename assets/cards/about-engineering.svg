@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 238" width="100%" role="img" aria-label="Enfoque Técnico">
+  
+  <defs>
+    <linearGradient id="bg-about-engineering" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#121926" />
+    </linearGradient>
+    <linearGradient id="accent-about-engineering" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="100%" stop-color="#0891B2" />
+    </linearGradient>
+    <linearGradient id="glow-about-engineering" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0" />
+    </linearGradient>
+    <clipPath id="clip-about-engineering">
+      <rect x="0.5" y="0.5" width="459" height="237" rx="14" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip-about-engineering)">
+    <rect x="0" y="0" width="460" height="238" fill="url(#bg-about-engineering)" />
+    <rect x="0" y="200.5" width="460" height="32" fill="url(#glow-about-engineering)" />
+    <rect x="0" y="232.5" width="460" height="5.5" fill="url(#accent-about-engineering)" />
+    <line x1="16" y1="1.5" x2="444" y2="1.5" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+  </g>
+  <rect x="0.5" y="0.5" width="459" height="237" rx="14" fill="none" stroke="#2B3440" stroke-width="1" />
+
+  <!-- Icon & Title -->
+  <rect x="24" y="20" width="38" height="38" rx="10" fill="rgba(6, 182, 212, 0.12)" stroke="rgba(6, 182, 212, 0.35)" stroke-width="1" />
+  
+        <g transform="translate(33, 29)">
+          <polygon points="10,2 18,6 10,10 2,6" fill="none" stroke="#06B6D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline points="2,10 10,14 18,10" fill="none" stroke="#06B6D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <polyline points="2,14 10,18 18,14" fill="none" stroke="#06B6D4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </g>
+  <text x="74" y="44" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Enfoque Técnico</text>
+
+  <!-- Bullets -->
+  <g>
+    <circle cx="29" cy="78" r="3.2" fill="#06B6D4" />
+    <text x="42" y="82" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.8">APIs REST con Node.js y Express: arquitectura por</text>
+    <text x="42" y="100.5" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.8">capas, validación estricta, middlewares y JWT.</text>
+    <circle cx="29" cy="126" r="3.2" fill="#06B6D4" />
+    <text x="42" y="130" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.8">Modelado y normalización en PostgreSQL y MySQL, con</text>
+    <text x="42" y="148.5" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.8">procedimientos almacenados PL/pgSQL y triggers.</text>
+    <circle cx="29" cy="174" r="3.2" fill="#06B6D4" />
+    <text x="42" y="178" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.8">Contenedores reproducibles con Docker y flujos de IA</text>
+    <text x="42" y="196.5" fill="#9BA6B2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12.8">aplicada con n8n, Qdrant y Google Gemini.</text>
+  </g>
+</svg>
