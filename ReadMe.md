@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Henrik+Anderson+Oloroso&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=T%C3%A9cnico+en+Desarrollo+de+Software+%C2%B7+Lotus+Neo&descAlignY=58&descSize=18" alt="Henrik Anderson Oloroso García - Técnico en Desarrollo de Software · Lotus Neo" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Henrik+Anderson+Oloroso&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=T%C3%A9cnico+en+Desarrollo+de+Software&descAlignY=58&descSize=18" alt="Henrik Anderson Oloroso García - Técnico en Desarrollo de Software" width="100%" />
 </div>
 
 <br />
