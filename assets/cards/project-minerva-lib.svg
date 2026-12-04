@@ -37,9 +37,8 @@
   <text x="74" y="38" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Minerva Lib</text>
   <text x="74" y="56" fill="#7D8590" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Gestión Bibliotecaria &amp; Catálogo Fullstack</text>
   
-      <rect x="344" y="23" width="92" height="22" rx="11" fill="#161B22" stroke="rgba(34, 197, 94, 0.38)" stroke-width="1" />
-      <circle cx="355" cy="34" r="3" fill="#22C55E" />
-      <text x="363" y="37.5" fill="#56D364" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700">PRODUCCIÓN</text>
+      <rect x="322" y="23" width="114" height="22" rx="11" fill="#161B22" stroke="rgba(244, 185, 66, 0.28)" stroke-width="1" />
+      <text x="379" y="37.5" text-anchor="middle" fill="#D97706" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700">FULLSTACK · WEB</text>
 
   <!-- Description -->
   <g>
@@ -71,6 +70,6 @@
 
   <!-- Footer -->
   <line x1="24" y1="208" x2="436" y2="208" stroke="#21262D" stroke-width="1" />
-  <text x="24" y="233" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">minerva-lib.netlify.app</text>
+  <text x="24" y="233" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">Anderson-Oloroso/minerva-lib</text>
   <text x="436" y="233" text-anchor="end" fill="#D97706" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Ver repositorio ↗</text>
 </svg>

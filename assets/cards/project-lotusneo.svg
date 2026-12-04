@@ -38,9 +38,8 @@
   <text x="74" y="38" fill="#E6EDF3" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700">Lotus Neo</text>
   <text x="74" y="56" fill="#7D8590" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Laboratorio de Ingeniería de Software</text>
   
-      <rect x="344" y="23" width="92" height="22" rx="11" fill="#161B22" stroke="rgba(34, 197, 94, 0.38)" stroke-width="1" />
-      <circle cx="355" cy="34" r="3" fill="#22C55E" />
-      <text x="363" y="37.5" fill="#56D364" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700">PRODUCCIÓN</text>
+      <rect x="347" y="23" width="89" height="22" rx="11" fill="#161B22" stroke="rgba(249, 115, 22, 0.28)" stroke-width="1" />
+      <text x="391.5" y="37.5" text-anchor="middle" fill="#F59E0B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="9.5" font-weight="700">MARCA · WEB</text>
 
   <!-- Description -->
   <g>
@@ -73,6 +72,6 @@
 
   <!-- Footer -->
   <line x1="24" y1="208" x2="436" y2="208" stroke="#21262D" stroke-width="1" />
-  <text x="24" y="233" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">lotusneo.dev</text>
+  <text x="24" y="233" fill="#7D8590" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11">Anderson-Oloroso/lotusneo</text>
   <text x="436" y="233" text-anchor="end" fill="#F59E0B" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">Ver repositorio ↗</text>
 </svg>

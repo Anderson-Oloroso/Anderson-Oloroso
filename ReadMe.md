@@ -47,14 +47,13 @@
 - **Ingeniería de Datos SQL-First:** Modelado, normalización y consulta de bases de datos relacionales con PostgreSQL y MySQL, incluyendo procedimientos almacenados (`PL/pgSQL`), triggers y separación DDL/DML/DQL.
 - **IA Aplicada & Automatización:** Búsqueda semántica con embeddings de Google Gemini y Qdrant, asistentes RAG con rol inalterable y orquestación de flujos de trabajo en n8n.
 - **Contenedores & Cloud:** Entornos reproducibles con Docker Compose y despliegues desacoplados para servicios y aplicaciones web.
-- **Experiencia Operativa:** Soporte técnico, diagnóstico de equipos y optimización de inventarios y registros digitales en el Ministerio de la Defensa Nacional.
 - **Idiomas:** Español (Nativo) | Inglés C1 (Capacidad técnica y fluidez profesional).
 - **Visión:** Construir software eficiente, limpio y escalable con proyección directa hacia la ciberseguridad.
 
 <br />
 
 <p align="center">
-  <img src="./assets/cards/stat-focus.svg" alt="Especialidad: APIs REST, SQL e IA" width="31.5%" />&nbsp;&nbsp;<img src="./assets/cards/stat-experience.svg" alt="Experiencia: Ministerio de la Defensa Nacional" width="31.5%" />&nbsp;&nbsp;<img src="./assets/cards/stat-profile.svg" alt="Idiomas y Base: ES Nativo, EN C1" width="31.5%" />
+  <img src="./assets/cards/stat-focus.svg" alt="Especialidad: APIs REST, SQL e IA" width="31.5%" />&nbsp;&nbsp;<img src="./assets/cards/stat-architecture.svg" alt="Arquitectura: Modular, SQL-First y Docker" width="31.5%" />&nbsp;&nbsp;<img src="./assets/cards/stat-profile.svg" alt="Idiomas y Base: ES Nativo, EN C1" width="31.5%" />
 </p>
 
 <br />
@@ -132,23 +131,9 @@
   <a href="https://github.com/Anderson-Oloroso/tech-zone"><img src="./assets/cards/project-tech-zone.svg" alt="TechZone — Ingeniería de Datos Relacional SQL-First" width="48%" /></a>&nbsp;&nbsp;<a href="https://github.com/Anderson-Oloroso/lotusneo"><img src="./assets/cards/project-lotusneo.svg" alt="Lotus Neo — Laboratorio de Ingeniería de Software" width="48%" /></a>
 </p>
 
-<div align="center">
-  <sub><strong>Demos en Producción:</strong></sub><br /><br />
-  <a href="https://lotusneo.dev">
-    <img src="https://img.shields.io/badge/Lotus_Neo-lotusneo.dev-0891b2?style=flat-square&logo=vercel&logoColor=white" alt="Lotus Neo Demo" />
-  </a>
-  <a href="https://orion-link.netlify.app">
-    <img src="https://img.shields.io/badge/Orion_Link-CRM_FTTH-06B6D4?style=flat-square&logo=netlify&logoColor=white" alt="Orion Link Demo" />
-  </a>
-  <a href="https://minerva-lib.netlify.app/">
-    <img src="https://img.shields.io/badge/Minerva_Lib-Cat%C3%A1logo_Web-F4B942?style=flat-square&logo=netlify&logoColor=black" alt="Minerva Lib Demo" />
-  </a>
-  <a href="https://anderson-oloroso.github.io/my-personal-brand/">
-    <img src="https://img.shields.io/badge/Portafolio-my--personal--brand-22C55E?style=flat-square&logo=githubpages&logoColor=white" alt="Portafolio Demo" />
-  </a>
-  <br /><br />
+<p align="center">
   <sub>Otros experimentos en laboratorio: <a href="https://github.com/Anderson-Oloroso/prisma-vault">Prisma Vault</a></sub>
-</div>
+</p>
 
 <br />
 <p align="center"><img src="./assets/cards/divider-accent.svg" alt="" width="100%" /></p>
