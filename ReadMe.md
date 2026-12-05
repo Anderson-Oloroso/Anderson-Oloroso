@@ -2,13 +2,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Henrik+Anderson+Oloroso&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=T%C3%A9cnico+en+Desarrollo+de+Software&descAlignY=58&descSize=18" alt="Henrik Anderson Oloroso García - Técnico en Desarrollo de Software" width="100%" />
 </div>
 
-<br />
-
 <div align="center">
-  <!-- Saludo animado -->
-  <img src="https://raw.githubusercontent.com/MartinMuzatko/gif-me-more-assets/master/assets/wave.gif" width="30" alt="Waving Hand" />
-
-  <br /><br />
 
   <a href="https://lotusneo.dev">
     <img src="https://img.shields.io/badge/Lotus_Neo-Laboratorio-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Lotus Neo" />
