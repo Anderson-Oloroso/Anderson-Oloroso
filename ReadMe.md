@@ -5,12 +5,8 @@
 <br />
 
 <div align="center">
-  <!-- Saludo animado e imagen de perfil -->
+  <!-- Saludo animado -->
   <img src="https://raw.githubusercontent.com/MartinMuzatko/gif-me-more-assets/master/assets/wave.gif" width="30" alt="Waving Hand" />
-
-  <br /><br />
-
-  <img src="image.png?raw=true" width="180" height="180" alt="Henrik Anderson Oloroso García" style="border-radius: 50%; object-fit: cover; box-shadow: 0px 4px 15px rgba(0,0,0,0.3);" />
 
   <br /><br />
 
@@ -28,7 +24,8 @@
 
 <p align="center">
   <strong>Técnico en Desarrollo de Software · Ciudad de Guatemala, Guatemala</strong>
-  <br /><br />
+</p>
+<p align="justify">
   <em>Hola, soy Henrik Anderson Oloroso García, profesional curioso, resiliente y enfocado en resultados medibles. Especializado en APIs REST modulares con Node.js y Express, modelado y normalización de bases de datos relacionales en PostgreSQL y MySQL, contenerización con Docker y automatizaciones con IA aplicada (n8n, Qdrant y Google Gemini). Con proyección hacia soluciones escalables y ciberseguridad.</em>
 </p>
 
@@ -43,12 +40,16 @@
 
 ## 🎯 Sobre Mí
 
+<div align="justify">
+
 - **Arquitectura Backend:** Desarrollo de APIs REST por capas (`routes → controllers → services → repositories`) con Node.js y Express, aplicando asincronía, validación estricta, middlewares, JWT y control de acceso por roles.
 - **Ingeniería de Datos SQL-First:** Modelado, normalización y consulta de bases de datos relacionales con PostgreSQL y MySQL, incluyendo procedimientos almacenados (`PL/pgSQL`), triggers y separación DDL/DML/DQL.
 - **IA Aplicada & Automatización:** Búsqueda semántica con embeddings de Google Gemini y Qdrant, asistentes RAG con rol inalterable y orquestación de flujos de trabajo en n8n.
 - **Contenedores & Cloud:** Entornos reproducibles con Docker Compose y despliegues desacoplados para servicios y aplicaciones web.
 - **Idiomas:** Español (Nativo) | Inglés C1 (Capacidad técnica y fluidez profesional).
 - **Visión:** Construir software eficiente, limpio y escalable con proyección directa hacia la ciberseguridad.
+
+</div>
 
 <br />
 
