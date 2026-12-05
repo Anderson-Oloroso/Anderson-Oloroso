@@ -7,7 +7,7 @@
 <div align="center">
   <!-- Saludo animado e imagen de perfil -->
   <img src="https://raw.githubusercontent.com/MartinMuzatko/gif-me-more-assets/master/assets/wave.gif" width="30" alt="Waving Hand" />
-  
+
   <br /><br />
 
   <img src="image.png?raw=true" width="180" height="180" alt="Henrik Anderson Oloroso García" style="border-radius: 50%; object-fit: cover; box-shadow: 0px 4px 15px rgba(0,0,0,0.3);" />
