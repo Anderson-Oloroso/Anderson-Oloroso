@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:0891b2,100:22c55e&text=Henrik+Anderson+Oloroso&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=T%C3%A9cnico+en+Desarrollo+de+Software&descAlignY=58&descSize=18" alt="Henrik Anderson Oloroso García - Técnico en Desarrollo de Software" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050912,50:0891b2,100:00e599&text=Henrik+Anderson+Oloroso&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=T%C3%A9cnico+en+Desarrollo+de+Software&descAlignY=58&descSize=18" alt="Henrik Anderson Oloroso García - Técnico en Desarrollo de Software" width="100%" />
 </div>
 
 <div align="center">
@@ -7,11 +7,11 @@
   <a href="https://lotusneo.dev">
     <img src="https://img.shields.io/badge/Lotus_Neo-Laboratorio-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Lotus Neo" />
   </a>
-  <a href="https://anderson-oloroso.github.io/my-personal-brand/">
-    <img src="https://img.shields.io/badge/Portafolio-Ver_Sitio-22c55e?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
+  <a href="https://anderson-oloroso.github.io/devfolio/">
+    <img src="https://img.shields.io/badge/DevFolio-Portafolio_En_Vivo-00e599?style=for-the-badge&logo=googlechrome&logoColor=050912" alt="DevFolio — Portafolio Interactivo" />
   </a>
   <a href="https://github.com/Anderson-Oloroso?tab=repositories">
-    <img src="https://img.shields.io/badge/Proyectos-GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/Proyectos-GitHub-050912?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=Anderson-Oloroso&style=for-the-badge&color=0891b2&label=VISITAS" alt="Profile views" />
 </div>
@@ -24,8 +24,8 @@
 </p>
 
 <div align="center">
-  <a href="https://github.com/Anderson-Oloroso">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=800&color=22C55E&center=true&vCenter=true&width=980&lines=APIs+REST+modulares+con+Node.js%2C+Express+y+JavaScript...;Ingenier%C3%ADa+de+Datos+SQL-First+(PostgreSQL+%26+MySQL)...;IA+Aplicada+y+RAG+con+Qdrant%2C+Google+Gemini+y+n8n...;Entornos+reproducibles+con+Docker+Compose+y+Cloud...;Arquitecturas+limpias%2C+RBAC+y+seguridad+en+frontera..." alt="Typing SVG" />
+  <a href="https://anderson-oloroso.github.io/devfolio/">
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=800&color=00E599&center=true&vCenter=true&width=980&lines=APIs+REST+modulares+con+Node.js%2C+Express+y+JavaScript...;Ingenier%C3%ADa+de+Datos+SQL-First+(PostgreSQL+%26+MySQL)...;IA+Aplicada+y+RAG+con+Qdrant%2C+Google+Gemini+y+n8n...;Entornos+reproducibles+con+Docker+Compose+y+Cloud...;Arquitecturas+limpias%2C+RBAC+y+seguridad+en+frontera..." alt="Typing SVG" />
   </a>
 </div>
 
@@ -127,7 +127,7 @@
 </p>
 
 <p align="center">
-  <sub>Otros experimentos en laboratorio: <a href="https://github.com/Anderson-Oloroso/prisma-vault">Prisma Vault</a></sub>
+  <sub>Portafolio interactivo y laboratorio: <a href="https://anderson-oloroso.github.io/devfolio/">DevFolio (Live)</a> · <a href="https://github.com/Anderson-Oloroso/devfolio">Código Fuente DevFolio</a> · <a href="https://github.com/Anderson-Oloroso/prisma-vault">Prisma Vault</a></sub>
 </p>
 
 <br />
@@ -169,7 +169,7 @@
   <a href="https://lotusneo.dev">
     <img src="https://img.shields.io/badge/Lotus_Neo-lotusneo.dev-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Lotus Neo" />
   </a>
-  <a href="https://anderson-oloroso.github.io/my-personal-brand/">
-    <img src="https://img.shields.io/badge/Portafolio_Web-Anderson--Oloroso-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Portafolio Anderson-Oloroso" />
+  <a href="https://anderson-oloroso.github.io/devfolio/">
+    <img src="https://img.shields.io/badge/DevFolio-Anderson--Oloroso-00e599?style=for-the-badge&logo=github&logoColor=050912" alt="DevFolio Anderson-Oloroso" />
   </a>
 </div>
