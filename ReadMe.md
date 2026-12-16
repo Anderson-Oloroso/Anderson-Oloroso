@@ -7,7 +7,7 @@
   <a href="https://lotusneo.dev">
     <img src="https://img.shields.io/badge/Lotus_Neo-Laboratorio-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Lotus Neo" />
   </a>
-  <a href="https://anderson-oloroso.github.io/devfolio/">
+  <a href="https://devfolio.lotusneo.dev/">
     <img src="https://img.shields.io/badge/DevFolio-Portafolio_En_Vivo-00e599?style=for-the-badge&logo=googlechrome&logoColor=050912" alt="DevFolio — Portafolio Interactivo" />
   </a>
   <a href="https://github.com/Anderson-Oloroso?tab=repositories">
@@ -24,7 +24,7 @@
 </p>
 
 <div align="center">
-  <a href="https://anderson-oloroso.github.io/devfolio/">
+  <a href="https://devfolio.lotusneo.dev/">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2600&pause=800&color=00E599&center=true&vCenter=true&width=980&lines=APIs+REST+modulares+con+Node.js%2C+Express+y+JavaScript...;Ingenier%C3%ADa+de+Datos+SQL-First+(PostgreSQL+%26+MySQL)...;IA+Aplicada+y+RAG+con+Qdrant%2C+Google+Gemini+y+n8n...;Entornos+reproducibles+con+Docker+Compose+y+Cloud...;Arquitecturas+limpias%2C+RBAC+y+seguridad+en+frontera..." alt="Typing SVG" />
   </a>
 </div>
@@ -127,7 +127,7 @@
 </p>
 
 <p align="center">
-  <sub>Portafolio interactivo y laboratorio: <a href="https://anderson-oloroso.github.io/devfolio/">DevFolio (Live)</a> · <a href="https://github.com/Anderson-Oloroso/devfolio">Código Fuente DevFolio</a> · <a href="https://github.com/Anderson-Oloroso/prisma-vault">Prisma Vault</a></sub>
+  <sub>Portafolio interactivo y laboratorio: <a href="https://devfolio.lotusneo.dev/">DevFolio (devfolio.lotusneo.dev)</a> · <a href="https://github.com/Anderson-Oloroso/devfolio">Código Fuente DevFolio</a> · <a href="https://github.com/Anderson-Oloroso/prisma-vault">Prisma Vault</a></sub>
 </p>
 
 <br />
@@ -169,7 +169,7 @@
   <a href="https://lotusneo.dev">
     <img src="https://img.shields.io/badge/Lotus_Neo-lotusneo.dev-0891b2?style=for-the-badge&logo=vercel&logoColor=white" alt="Lotus Neo" />
   </a>
-  <a href="https://anderson-oloroso.github.io/devfolio/">
-    <img src="https://img.shields.io/badge/DevFolio-Anderson--Oloroso-00e599?style=for-the-badge&logo=github&logoColor=050912" alt="DevFolio Anderson-Oloroso" />
+  <a href="https://devfolio.lotusneo.dev/">
+    <img src="https://img.shields.io/badge/DevFolio-devfolio.lotusneo.dev-00e599?style=for-the-badge&logo=github&logoColor=050912" alt="DevFolio Anderson-Oloroso" />
   </a>
 </div>
